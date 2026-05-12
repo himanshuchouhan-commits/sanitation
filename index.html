@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>AI Grievance Classification System</title>
+
+  <!-- CSS FILE -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ <nav>
+
+  <h1>SmartGrievance</h1>
+
+  <ul>
+
+    <li><a href="#home">Home</a></li>
+    <li><a href="#problem">Problem</a></li>
+    <li><a href="#issues">Issues</a></li>
+    <li><a href="#solution">Solution</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#metrics">Metrics</a></li>
+    <li><a href="#complaint">Complaint</a></li>
+
+    <li id="loginBtn">
+      <button class="nav-btn" onclick="openAuth('login')">
+        Login
+      </button>
+    </li>
+
+    <li id="signupBtn">
+      <button class="nav-btn signup-btn" onclick="openAuth('signup')">
+        Sign Up
+      </button>
+    </li>
+
+    <li>
+
+      <div class="profile-box" id="profileBox">
+
+        <div class="profile-circle" id="profileCircle">
+          U
+        </div>
+
+        <div class="profile-dropdown" id="profileDropdown">
+
+          <p id="profileName">
+            User
+          </p>
+
+          <button onclick="logoutUser()">
+            Logout
+          </button>
+
+        </div>
+
+      </div>
+
+    </li>
+
+  </ul>
+
+</nav>
+  <section class="hero" id="home">
+    <div class="hero-content">
+
+      <h2>
+        AI-Based Citizen Grievance Classification System
+      </h2>
+
+      <p>
+        Smart sanitation complaint management system where citizens can report garbage, drainage and cleanliness issues with image proof and location.
+      </p>
+
+      <button class="btn" onclick="scrollToComplaint()">
+        Report Complaint
+      </button>
+
+    </div>
+  </section>
+
+  <section id="problem">
+
+    <h2 class="title">Sanitation Challenges</h2>
+<div class="profile-box" id="profileBox">
+
+  <div class="profile-circle" id="profileCircle">
+    U
+  </div>
+
+  <div class="profile-dropdown" id="profileDropdown">
+
+    <p id="profileName">
+      User
+    </p>
+
+    <button onclick="logoutUser()">
+      Logout
+    </button>
+
+  </div>
+
+</div>
+    
+    <div class="card-container">
+
+      <div class="card">
+        <h3>Delayed Complaint Handling</h3>
+
+        <p>
+          Citizens face long waiting times because complaints are manually processed.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Inefficient Manual Processing</h3>
+
+        <p>
+          Human operators manually classify complaints causing delays.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Wrong Complaint Routing</h3>
+
+        <p>
+          Complaints often reach incorrect departments reducing efficiency.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="issues">
+
+    <h2 class="title">Common Sanitation Issues</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <img src="garbage.jpg">
+
+        <h3>Garbage Overflow</h3>
+
+        <p>
+          Overflowing bins causing pollution and health hazards.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="street.jpg">
+
+        <h3>Dirty Streets</h3>
+
+        <p>
+          Litter and debris reducing public cleanliness.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="drainage.jpeg">
+
+        <h3>Blocked Drainage</h3>
+
+        <p>
+          Clogged drains causing flooding and mosquito breeding.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="solution">
+
+    <h2 class="title">Our AI-Powered Solution</h2>
+
+    <div class="flow">
+      <div class="flow-box">Citizen</div>
+      <div class="flow-box">Website</div>
+      <div class="flow-box">AI Agent</div>
+      <div class="flow-box">Department</div>
+      <div class="flow-box">Action Taken</div>
+    </div>
+
+  </section>
+
+  <section id="features">
+
+    <h2 class="title">Core Features</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <h3>Automated Classification</h3>
+
+        <p>
+          AI automatically categorizes complaints with high accuracy.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Real-Time Routing</h3>
+
+        <p>
+          Complaints instantly reach the correct department.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Status Tracking</h3>
+
+        <p>
+          Citizens receive complaint updates in real time.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="metrics">
+
+    <h2 class="title">System Performance</h2>
+
+    <div class="metrics">
+
+      <div class="metric-box">
+        <h2>94.7%</h2>
+        <p>Classification Accuracy</p>
+      </div>
+
+      <div class="metric-box">
+        <h2>3s</h2>
+        <p>Processing Time</p>
+      </div>
+
+      <div class="metric-box">
+        <h2>94.2%</h2>
+        <p>Resolution Rate</p>
+      </div>
+
+      <div class="metric-box">
+        <h2>89.5%</h2>
+        <p>Citizen Satisfaction</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="complaint">
+
+    <h2 class="title">Register Complaint</h2>
+
+    <div class="form-container">
+
+      <div class="form-group">
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+      </div>
+
+      <div class="form-group">
+        <label>Complaint Type</label>
+
+        <select id="complaintType">
+          <option>Garbage Overflow</option>
+          <option>Dirty Street</option>
+          <option>Blocked Drainage</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Complaint Details</label>
+
+        <textarea
+          id="complaintDetails"
+          placeholder="Describe the issue..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Upload Image Proof</label>
+
+        <input
+          type="file"
+          id="imageUpload"
+          accept="image/*"
+          onchange="previewImage(event)">
+
+        <img id="previewImage">
+      </div>
+
+      <div class="form-group">
+        <button
+          class="btn"
+          type="button"
+          onclick="getCurrentLocation()">
+          Use Current Location
+        </button>
+      </div>
+
+      <div class="form-group">
+        <label>Search Complaint Location</label>
+
+        <input
+          type="text"
+          id="locationSearch"
+          placeholder="Search location..."
+          autocomplete="off">
+
+        <div id="suggestions"></div>
+      </div>
+
+      <iframe
+        id="mapFrame"
+        src="https://maps.google.com/maps?q=india&z=5&output=embed">
+      </iframe>
+
+      <button class="btn" onclick="submitComplaint()">
+        Submit Complaint
+      </button>
+
+    </div>
+  </section>
+
+  <section id="smartDustbin">
+
+  <h2 class="title">
+    Smart QR Dustbin Complaint System
+  </h2>
+
+  <div class="form-container">
+
+    <div class="card">
+
+      <h3>
+        Scan Dustbin QR
+      </h3>
+
+      <p>
+        Citizens can scan the QR code attached on dustbins.
+        Complaint will automatically register with location.
+      </p>
+
+      <div class="form-group">
+
+        <label>Dustbin QR ID</label>
+
+        <input
+          type="text"
+          id="dustbinId"
+          placeholder="Auto detected from QR">
+
+      </div>
+
+      <button
+        class="btn"
+        onclick="autoSubmitDustbinComplaint()">
+
+        Auto Submit Overflow Complaint
+
+      </button>
+
+    </div>
+
+  </div></section>
+
+  <footer>
+    <p>
+      © 2026 AI Grievance Classification System
+    </p>
+  </footer>
+
+  <!-- JS FILE -->
+  <script src="script.js"></script>
+
+</body>
+</html>
